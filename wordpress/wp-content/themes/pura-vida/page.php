@@ -13,7 +13,6 @@ get_header();
 		<?php the_post(); ?>
 		<header class="page-hero">
 			<div class="wrap reveal">
-				<span class="section__eyebrow"><?php esc_html_e( 'Pura Vida Prepping', 'pura-vida' ); ?></span>
 				<h1><?php the_title(); ?></h1>
 				<?php if ( has_excerpt() ) : ?>
 					<p><?php echo esc_html( get_the_excerpt() ); ?></p>

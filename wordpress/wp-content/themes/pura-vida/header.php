@@ -13,17 +13,22 @@
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
+<!--
+THESIS: Power for hill builds is specified like a construction sheet, not sold as solar vibe.
+OWN-WORLD: Blueprint paper #E6E1D6, graphite ink, canopy green, orange stamp CTA; hairline rules, title blocks, elevation drawings; Bricolage + Atkinson.
+STORY: Visitor sees a jungle-ready home specified, believes Pura Vida can size it, goes to Energy Freedom.
+FIRST VIEWPORT: Full-bleed casa elevation field; double-ruled title plate top-right with canopy-green brand + orange Energy Freedom stamp only.
+FORM: Construction Elevation Sheets (grounded #4); seed d5afe8bb; Comp A elevation-field.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+-->
 
 <a class="screen-reader-text" href="#main"><?php esc_html_e( 'Skip to content', 'pura-vida' ); ?></a>
 
 <header class="site-header">
 	<div class="wrap site-header__inner">
 		<a class="site-brand" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-			<img class="site-brand__mark" src="<?php echo esc_url( pura_vida_img( 'logo.png' ) ); ?>" alt="" width="40" height="40">
-			<span class="site-brand__text">
-				<span class="site-brand__name"><?php bloginfo( 'name' ); ?></span>
-				<span class="site-brand__tag"><?php esc_html_e( 'Alternative Energy', 'pura-vida' ); ?></span>
-			</span>
+			<img class="site-brand__mark" src="<?php echo esc_url( pura_vida_img( 'logo.png' ) ); ?>" alt="" width="28" height="28">
+			<span class="site-brand__name"><?php bloginfo( 'name' ); ?></span>
 		</a>
 
 		<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="<?php esc_attr_e( 'Menu', 'pura-vida' ); ?>">

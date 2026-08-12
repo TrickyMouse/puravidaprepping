@@ -11,17 +11,15 @@ get_header();
 <main id="main">
 	<header class="page-hero">
 		<div class="wrap reveal">
-			<span class="section__eyebrow"><?php esc_html_e( 'Contact', 'pura-vida' ); ?></span>
-			<h1><?php esc_html_e( 'Let\'s talk energy', 'pura-vida' ); ?></h1>
-			<p><?php esc_html_e( 'Questions via WhatsApp, phone, text, or email — we are here for unique homes and projects across Costa Rica.', 'pura-vida' ); ?></p>
+			<h1><?php esc_html_e( 'Contact', 'pura-vida' ); ?></h1>
+			<p><?php esc_html_e( 'WhatsApp, phone, text, or email — tell us about your hillside home or project.', 'pura-vida' ); ?></p>
 		</div>
 	</header>
 
 	<section class="section">
-		<div class="wrap contact-band" style="align-items: start;">
+		<div class="wrap contact-grid">
 			<div class="reveal">
-				<span class="section__eyebrow"><?php esc_html_e( 'Reach us', 'pura-vida' ); ?></span>
-				<div class="contact-list" style="margin-top: 1.5rem;">
+				<div class="contact-list">
 					<a href="https://wa.me/50660428538">
 						<small><?php esc_html_e( 'WhatsApp', 'pura-vida' ); ?></small>
 						+506 6042 8538
@@ -35,9 +33,12 @@ get_header();
 						Tinamaste, Pérez Zeledón, Costa Rica
 					</span>
 				</div>
+				<div class="button-row" style="margin-top: 1.75rem;">
+					<a class="button" href="<?php echo esc_url( home_url( '/energy-freedom/' ) ); ?>"><?php esc_html_e( 'Review Energy Freedom', 'pura-vida' ); ?></a>
+				</div>
 			</div>
 
-			<form class="contact-form reveal reveal-delay-1" action="mailto:energy@puravidaprepping.com" method="get" enctype="text/plain">
+			<form class="contact-form reveal" action="mailto:energy@puravidaprepping.com" method="get" enctype="text/plain">
 				<label>
 					<?php esc_html_e( 'Name', 'pura-vida' ); ?>
 					<input type="text" name="subject" required placeholder="<?php esc_attr_e( 'Your name', 'pura-vida' ); ?>">

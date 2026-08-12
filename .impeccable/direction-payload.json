@@ -1,0 +1,75 @@
+{
+  "title": "Choose the visual world",
+  "question": "This roll ran with challengers. Keep the assigned world, take an alternate, re-roll, or take the category standard.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Construction Elevation Sheets",
+      "kicker": "THE ROLL",
+      "lineage": "Costa Rican hillside builder drawings — elevations, title blocks, material schedules",
+      "thesis": "The site reads like a build document: power is specified, not sold as vibe.",
+      "palette": ["#E6E1D6", "#1C2420", "#2F5D4A", "#C45C26", "#8A8378"],
+      "materials": ["blueprint paper grain", "graphite dimension lines", "ink title blocks", "zinc roof hatch"],
+      "viewport": "Full-bleed elevation of a hillside casa with Pura Vida Prepping as the sheet title and Energy Freedom as the primary callout in the title block.",
+      "risk": "Can feel cold or bureaucratic if the human jungle proof never enters the sheet.",
+      "sketch": ".impeccable/sketches/assigned.webp"
+    },
+    {
+      "id": "challenger-night-market",
+      "label": "Hillside Package Market",
+      "kicker": "CHALLENGER",
+      "lineage": "Night-market sign river → temporary districts of energy choices",
+      "thesis": "Packages hang like stall boards along a humid night path toward Energy Freedom.",
+      "palette": ["#0B0A09", "#F0A202", "#1D4E89", "#C1121F", "#F4F1DE"],
+      "materials": ["hand-painted boards", "awning fabric", "lantern glow", "wet asphalt sheen"],
+      "viewport": "A dark lane of lit package boards; Solar 5K and 15K as stall signs; one bright path arrow to Energy Freedom.",
+      "risk": "Reads festival-tourism if the hill-build context is soft.",
+      "case": "Wins on product clarity for pricing path; identification is mixed for hill builders vs night markets.",
+      "sketch": ".impeccable/sketches/challenger-night-market.webp",
+      "hero": ".impeccable/quality-bar/night-market-hero.webp",
+      "board": ".impeccable/quality-bar/night-market-board.webp"
+    },
+    {
+      "id": "challenger-oscilloscope",
+      "label": "Signal Bench Power",
+      "kicker": "CHALLENGER",
+      "lineage": "CRT oscilloscope / instrument bench grammar",
+      "thesis": "Energy Freedom is a locked waveform you size — measure first, then commit.",
+      "palette": ["#0A0F0C", "#39FF14", "#6B7280", "#F59E0B", "#E5E7EB"],
+      "materials": ["phosphor glass", "etched graticule", "detented knobs", "bezel aluminum"],
+      "viewport": "Near-black instrument face; brand as readout header; package traces as two locked waveforms labeled 5K and 15K with Energy Freedom as arm trigger.",
+      "risk": "Feels lab/tech and may underplay jungle-local trust.",
+      "case": "Strong product clarity for sizing power; weaker cultural identification with Costa Rica hills.",
+      "sketch": ".impeccable/sketches/challenger-oscilloscope.webp",
+      "hero": ".impeccable/quality-bar/oscilloscope-hero.webp",
+      "board": ".impeccable/quality-bar/oscilloscope-board.webp"
+    },
+    {
+      "id": "challenger-jp-density",
+      "label": "Dense Spec Mosaic",
+      "kicker": "CHALLENGER",
+      "lineage": "Japanese high-density web module mosaic",
+      "thesis": "Every real price and component tiles edge-to-edge — no SaaS emptiness.",
+      "palette": ["#FFFFFF", "#111111", "#E10600", "#F3F4F6", "#6B7280"],
+      "materials": ["hairline rules", "module tabs", "compact gothic type", "badge chips"],
+      "viewport": "Bright packed grid of package modules and brand tabs; Energy Freedom as the persistent red utility tab.",
+      "risk": "Reads import-ecommerce Japan more than jungle-tested Costa Rica.",
+      "case": "Best scan density for prices; loses audience identification against hill-build culture.",
+      "sketch": ".impeccable/sketches/challenger-jp-density.webp",
+      "hero": ".impeccable/quality-bar/jp-density-hero.webp",
+      "board": ".impeccable/quality-bar/jp-density-board.webp"
+    }
+  ],
+  "reroll": true,
+  "steer": true,
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "Clean solar marketing executed at full craft — panels, proof, packages, contact.",
+    "palette": ["#0F172A", "#F8FAFC", "#EA580C", "#16A34A", "#94A3B8"],
+    "materials": ["full-bleed roof photography", "soft UI cards", "logo row", "orange CTA"],
+    "viewport": "Dark or light hero with solar install photo, brand lockup, and dual CTAs to packages and contact.",
+    "risk": "Indistinguishable from any competent solar contractor site.",
+    "sketch": ".impeccable/sketches/canon.webp"
+  }
+}

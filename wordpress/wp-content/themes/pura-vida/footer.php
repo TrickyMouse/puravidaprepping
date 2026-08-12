@@ -10,7 +10,7 @@
 		<div class="footer-grid">
 			<div>
 				<div class="footer-brand"><?php bloginfo( 'name' ); ?></div>
-				<p><?php esc_html_e( 'Making sustainable energy accessible in Costa Rica — off-grid, on-grid, and everything between.', 'pura-vida' ); ?></p>
+				<p><?php esc_html_e( 'Jungle-tested sustainable energy for Costa Rica — off-grid, on-grid, and everything between.', 'pura-vida' ); ?></p>
 			</div>
 			<div class="footer-col">
 				<h3><?php esc_html_e( 'Explore', 'pura-vida' ); ?></h3>

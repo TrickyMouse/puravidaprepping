@@ -9,11 +9,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PURA_VIDA_VERSION', '1.0.0' );
+define( 'PURA_VIDA_VERSION', '2.1.0' );
 
-/**
- * Theme setup.
- */
 function pura_vida_setup() {
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'post-thumbnails' );
@@ -38,19 +35,13 @@ function pura_vida_setup() {
 			'footer'  => __( 'Footer Menu', 'pura-vida' ),
 		)
 	);
-
-	add_image_size( 'pura-vida-hero', 1920, 1080, true );
-	add_image_size( 'pura-vida-card', 800, 600, true );
 }
 add_action( 'after_setup_theme', 'pura_vida_setup' );
 
-/**
- * Enqueue scripts and styles.
- */
 function pura_vida_assets() {
 	wp_enqueue_style(
 		'pura-vida-fonts',
-		'https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap',
+		'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap',
 		array(),
 		null
 	);
@@ -72,22 +63,10 @@ function pura_vida_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'pura_vida_assets' );
 
-/**
- * Theme image helper.
- *
- * @param string $filename Image file name in assets/images.
- * @return string
- */
 function pura_vida_img( $filename ) {
 	return get_template_directory_uri() . '/assets/images/' . ltrim( $filename, '/' );
 }
 
-/**
- * Body classes.
- *
- * @param array $classes Classes.
- * @return array
- */
 function pura_vida_body_classes( $classes ) {
 	if ( is_front_page() ) {
 		$classes[] = 'is-front';
@@ -96,30 +75,16 @@ function pura_vida_body_classes( $classes ) {
 }
 add_filter( 'body_class', 'pura_vida_body_classes' );
 
-/**
- * Excerpt length.
- *
- * @param int $length Length.
- * @return int
- */
-function pura_vida_excerpt_length( $length ) {
+function pura_vida_excerpt_length() {
 	return 24;
 }
 add_filter( 'excerpt_length', 'pura_vida_excerpt_length' );
 
-/**
- * Excerpt more.
- *
- * @return string
- */
 function pura_vida_excerpt_more() {
 	return '&hellip;';
 }
 add_filter( 'excerpt_more', 'pura_vida_excerpt_more' );
 
-/**
- * Fallback menu when no menu is assigned.
- */
 function pura_vida_fallback_menu() {
 	$items = array(
 		home_url( '/' )                => __( 'Home', 'pura-vida' ),
