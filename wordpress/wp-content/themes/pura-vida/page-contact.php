@@ -2,59 +2,61 @@
 /**
  * Template Name: Contact
  *
+ * Edit intro copy in Pages → Contact Us (title, excerpt, content).
+ * Edit WhatsApp / email / location in Appearance → Customize → Pura Vida Content.
+ *
  * @package Pura_Vida
  */
 
 get_header();
+
+$email = pura_vida_get_option( 'email' );
 ?>
 
 <main id="main">
-	<header class="page-hero">
-		<div class="wrap reveal">
-			<h1><?php esc_html_e( 'Contact', 'pura-vida' ); ?></h1>
-			<p><?php esc_html_e( 'WhatsApp, phone, text, or email — tell us about your hillside home or project.', 'pura-vida' ); ?></p>
-		</div>
-	</header>
-
-	<section class="section">
-		<div class="wrap contact-grid">
-			<div class="reveal">
-				<div class="contact-list">
-					<a href="https://wa.me/50660428538">
-						<small><?php esc_html_e( 'WhatsApp', 'pura-vida' ); ?></small>
-						+506 6042 8538
-					</a>
-					<a href="mailto:energy@puravidaprepping.com">
-						<small><?php esc_html_e( 'Email', 'pura-vida' ); ?></small>
-						energy@puravidaprepping.com
-					</a>
-					<span>
-						<small><?php esc_html_e( 'Location', 'pura-vida' ); ?></small>
-						Tinamaste, Pérez Zeledón, Costa Rica
-					</span>
-				</div>
-				<div class="button-row" style="margin-top: 1.75rem;">
-					<a class="button" href="<?php echo esc_url( home_url( '/energy-freedom/' ) ); ?>"><?php esc_html_e( 'Review Energy Freedom', 'pura-vida' ); ?></a>
-				</div>
+	<?php while ( have_posts() ) : ?>
+		<?php the_post(); ?>
+		<header class="page-hero">
+			<div class="wrap reveal">
+				<h1><?php the_title(); ?></h1>
+				<?php if ( has_excerpt() ) : ?>
+					<p><?php echo esc_html( get_the_excerpt() ); ?></p>
+				<?php endif; ?>
 			</div>
+		</header>
 
-			<form class="contact-form reveal" action="mailto:energy@puravidaprepping.com" method="get" enctype="text/plain">
-				<label>
-					<?php esc_html_e( 'Name', 'pura-vida' ); ?>
-					<input type="text" name="subject" required placeholder="<?php esc_attr_e( 'Your name', 'pura-vida' ); ?>">
-				</label>
-				<label>
-					<?php esc_html_e( 'Email', 'pura-vida' ); ?>
-					<input type="email" name="email" required placeholder="you@example.com">
-				</label>
-				<label>
-					<?php esc_html_e( 'Message', 'pura-vida' ); ?>
-					<textarea name="body" rows="6" required placeholder="<?php esc_attr_e( 'Tell us about your home or project…', 'pura-vida' ); ?>"></textarea>
-				</label>
-				<button class="button" type="submit"><?php esc_html_e( 'Send message', 'pura-vida' ); ?></button>
-			</form>
-		</div>
-	</section>
+		<section class="section">
+			<div class="wrap contact-grid">
+				<div class="reveal">
+					<?php if ( get_the_content() ) : ?>
+						<div class="entry-content" style="margin-bottom: 1.5rem;">
+							<?php the_content(); ?>
+						</div>
+					<?php endif; ?>
+					<?php pura_vida_contact_list(); ?>
+					<div class="button-row" style="margin-top: 1.75rem;">
+						<a class="button" href="<?php echo esc_url( home_url( '/energy-freedom/' ) ); ?>"><?php esc_html_e( 'Review Energy Freedom', 'pura-vida' ); ?></a>
+					</div>
+				</div>
+
+				<form class="contact-form reveal" action="<?php echo esc_url( 'mailto:' . $email ); ?>" method="get" enctype="text/plain">
+					<label>
+						<?php esc_html_e( 'Name', 'pura-vida' ); ?>
+						<input type="text" name="subject" required placeholder="<?php esc_attr_e( 'Your name', 'pura-vida' ); ?>">
+					</label>
+					<label>
+						<?php esc_html_e( 'Email', 'pura-vida' ); ?>
+						<input type="email" name="email" required placeholder="you@example.com">
+					</label>
+					<label>
+						<?php esc_html_e( 'Message', 'pura-vida' ); ?>
+						<textarea name="body" rows="6" required placeholder="<?php esc_attr_e( 'Tell us about your home or project…', 'pura-vida' ); ?>"></textarea>
+					</label>
+					<button class="button" type="submit"><?php esc_html_e( 'Send message', 'pura-vida' ); ?></button>
+				</form>
+			</div>
+		</section>
+	<?php endwhile; ?>
 </main>
 
 <?php
