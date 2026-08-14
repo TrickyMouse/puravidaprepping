@@ -535,7 +535,7 @@ body:not(.is-front) .site-header {
 }
 
 .section--band {
-  background: color-mix(in srgb, var(--paper-deep) 70%, var(--paper));
+  background: var(--paper-deep);
 }
 
 .section--ink {

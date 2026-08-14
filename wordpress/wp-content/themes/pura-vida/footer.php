@@ -28,12 +28,8 @@
 			<div class="footer-col">
 				<h3><?php esc_html_e( 'Connect', 'pura-vida' ); ?></h3>
 				<ul>
-					<?php if ( pura_vida_get_option( 'whatsapp_url' ) && pura_vida_get_option( 'whatsapp' ) ) : ?>
-						<li><a href="<?php echo esc_url( pura_vida_get_option( 'whatsapp_url' ) ); ?>">WhatsApp <?php echo esc_html( pura_vida_get_option( 'whatsapp' ) ); ?></a></li>
-					<?php endif; ?>
-					<?php if ( pura_vida_get_option( 'email' ) ) : ?>
-						<li><a href="<?php echo esc_url( 'mailto:' . pura_vida_get_option( 'email' ) ); ?>"><?php echo esc_html( pura_vida_get_option( 'email' ) ); ?></a></li>
-					<?php endif; ?>
+					<li><a href="https://wa.me/50660428538">WhatsApp +506 6042 8538</a></li>
+					<li><a href="mailto:energy@puravidaprepping.com">energy@puravidaprepping.com</a></li>
 					<li><a href="https://www.instagram.com/puravidaprepping/" target="_blank" rel="noopener">Instagram</a></li>
 					<li><a href="https://www.facebook.com/puravidaprepping" target="_blank" rel="noopener">Facebook</a></li>
 				</ul>
@@ -41,7 +37,7 @@
 		</div>
 		<div class="footer-bottom">
 			<span>&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?></span>
-			<span><?php echo esc_html( pura_vida_get_option( 'location' ) ?: __( 'Tinamaste, Pérez Zeledón, Costa Rica', 'pura-vida' ) ); ?></span>
+			<span><?php esc_html_e( 'Tinamaste, Pérez Zeledón, Costa Rica', 'pura-vida' ); ?></span>
 		</div>
 	</div>
 </footer>
