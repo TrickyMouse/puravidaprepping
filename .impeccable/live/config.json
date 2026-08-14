@@ -1,8 +1,0 @@
-{
-  "files": [
-    "wordpress/wp-content/themes/pura-vida/footer.php"
-  ],
-  "insertBefore": "</body>",
-  "commentSyntax": "html",
-  "cspChecked": true
-}
