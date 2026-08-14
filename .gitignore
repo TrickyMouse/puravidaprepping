@@ -1,3 +1,5 @@
 .DS_Store
 assets-src/
 *.log
+.cursor/
+.impeccable/
